@@ -4,7 +4,7 @@
     "email": "andersm@dsau.dk",
     "class": 2023,
     "image": "andersmikkelsen.jpg",
-    "imageFocus": 60,
+    "imageFocus": 0,
     "title": { "da": "Formand", "en": "Chair" }
   },
     {
@@ -12,7 +12,7 @@
     "email": "bertram@dsau.dk",
     "class": 2023,
     "image": "bertram.jpg",
-    "imageFocus": 100,
+    "imageFocus": 0,
     "title": { "da": "Næstformand", "en": "Vice Chair" }
   },
   {
@@ -20,7 +20,7 @@
     "email": "victor@dsau.dk",
     "class": 2023,
     "image": "victor.jpg",
-    "imageFocus": 70,
+    "imageFocus": 0,
     "title": { "da": "Kasserer", "en": "Treasurer" }
   },
   {
@@ -35,8 +35,8 @@
     "name":"Marcus Pedersen",
     "email": "marcus@dsau.dk",
     "class": 2023,
-    "image": "tmp.png",
-    "imageFocus": 100,
+    "image": "marcus.jpg",
+    "imageFocus": 0,
     "title": { "da": "IT Ansvarlig", "en": "IT Responsible" }
   },
   {
@@ -44,23 +44,23 @@
     "email": "minkeu@dsau.dk",
     "class": 2023,
     "image": "minkeu.jpg",
-    "imageFocus": 100,
+    "imageFocus": 0,
     "title": { "da": "PR Ansvarlig", "en": "PR Responsible" }
   },
   {
     "name":"Eve Carolan",
     "email": "eve@dsau.dk",
     "class": 2023,
-    "image": "tmp.png",
-    "imageFocus": 100,
+    "image": "eve.jpg",
+    "imageFocus": 0,
     "title": { "da": "PR Ansvarlig", "en": "PR Responsible" }
   },
   {
     "name":"Camilla Søjberg",
     "email": "camilla@dsau.dk",
     "class": 2023,
-    "image": "tmp.png",
-    "imageFocus": 100,
+    "image": "camilla.jpg",
+    "imageFocus": 0,
     "title": { "da": "PR Ansvarlig", "en": "PR Responsible" }
   },
   {
@@ -76,7 +76,7 @@
     "email": "marc@dsau.dk",
     "class": 2023,
     "image": "march.jpg",
-    "imageFocus": 100,
+    "imageFocus": 0,
     "title": { "da": "Menig", "en": "Member" }
   },
   {
@@ -84,7 +84,7 @@
     "email": "kuhlwein@dsau.dk",
     "class": 2023,
     "image": "kuhlwein.jpg",
-    "imageFocus": 100,
+    "imageFocus": 0,
     "title": { "da": "Menig", "en": "Member" }
   }
 ]
