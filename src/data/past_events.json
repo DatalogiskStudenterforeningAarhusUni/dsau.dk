@@ -1,6 +1,18 @@
 [
   {
     "name": {
+      "da": "K-JAM",
+      "en": "K-JAM"
+    },
+    "date": "2026-11-20",
+    "sponsors": [
+      "bankdata",
+      "prosa",
+      "danske-commodities"
+    ]
+  },
+  {
+    "name": {
       "da": "Late Night Study Café E26",
       "en": "Late Night Study Café E26"
     },
