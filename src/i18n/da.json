@@ -45,7 +45,10 @@
   },
   "pastEvents": {
     "title": "Begivenheder",
-    "sponsoredBy": "Sponsoreret af"
+    "sponsoredBy": "Sponsoreret af",
+    "olderTitle": "Tidligere begivenheder",
+    "event": "Begivenhed",
+    "sponsors": "Sponsorer"
   },
   "rc": {
     "title": "Regnecentralen",

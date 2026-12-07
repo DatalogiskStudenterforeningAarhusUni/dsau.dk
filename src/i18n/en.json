@@ -45,7 +45,10 @@
   },
   "pastEvents": {
     "title": "Events",
-    "sponsoredBy": "Sponsored by"
+    "sponsoredBy": "Sponsored by",
+    "olderTitle": "Earlier events",
+    "event": "Event",
+    "sponsors": "Sponsors"
   },
   "rc": {
     "title": "Regnecentralen",

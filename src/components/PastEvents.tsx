@@ -46,12 +46,18 @@ function SponsorLogo({ sponsor }: { sponsor: Sponsor }) {
 export default function PastEvents() {
   const { t, lang } = useI18n()
   const sorted = [...(pastEvents as PastEvent[])].sort((a, b) => b.date.localeCompare(a.date))
+  // Events older than a year are listed in a compact table (names only, no logos)
+  const cutoff = new Date()
+  cutoff.setFullYear(cutoff.getFullYear() - 1)
+  const isOld = (e: PastEvent) => new Date(e.date) < cutoff
+  const recent = sorted.filter((e) => !isOld(e))
+  const older = sorted.filter(isOld)
 
   return (
     <section>
       <h2 className="text-2xl font-semibold mb-3 text-foreground dark:text-white">{t('pastEvents.title')}</h2>
       <div className="grid gap-4">
-        {sorted.map((e) => (
+        {recent.map((e) => (
           <Card key={`${e.date}-${e.name.da}`}>
             <CardHeader>
               <CardTitle>{e.name[lang]}</CardTitle>
@@ -70,6 +76,29 @@ export default function PastEvents() {
           </Card>
         ))}
       </div>
+      {older.length > 0 && (
+        <div className="mt-10">
+          <h3 className="text-xl font-semibold mb-3 text-foreground dark:text-white">{t('pastEvents.olderTitle')}</h3>
+          <div className="overflow-x-auto rounded-md border border-neutral-200 dark:border-neutral-700">
+            <table className="w-full text-sm text-left">
+              <thead className="bg-neutral-50 dark:bg-neutral-800 text-neutral-700 dark:text-neutral-300">
+                <tr>
+                  <th className="px-4 py-2 font-medium">{t('pastEvents.event')}</th>
+                  <th className="px-4 py-2 font-medium">{t('pastEvents.sponsors')}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-neutral-200 dark:divide-neutral-700 text-neutral-800 dark:text-neutral-200">
+                {older.map((e) => (
+                  <tr key={`${e.date}-${e.name.da}`}>
+                    <td className="px-4 py-2">{e.name[lang]}</td>
+                    <td className="px-4 py-2">{e.sponsors.map((id) => resolveSponsor(id).name).join(', ')}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      )}
     </section>
   )
 }
